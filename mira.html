@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MIRA operational cost and reward calculator | Industrial maintenance and rescheduling</title>
+<meta name="description" content="Calculate the operational cost and reward in Equation 9 of MIRA using your own maintenance, downtime, production and communication counts.">
+<link rel="canonical" href="https://ashraful388.github.io/research-publications/mira.html"><link rel="stylesheet" href="style.css"></head>
+<body><main><a href="./">Research publications</a><header><p class="kicker">Industrial IoT · Babu, AlArjani and Lahby (2026)</p><h1>MIRA reward calculator</h1>
+<p>Apply Equation 9 to one decision step or to totals over a trajectory for its undiscounted return. Tardiness is the increment in weighted tardiness. Downtime is counted per unavailable machine per step.</p>
+<a href="https://doi.org/10.3390/fi18080430">Read the paper and Table 3</a></header>
+<section><h2>Score a scenario</h2><p>Enter counts or quantities in the indicated units. Each label shows its published coefficient.</p>
+<div class="fields" id="fields"></div><noscript>Enable JavaScript to use the calculator. The worked example below is available offline.</noscript>
+<p class="score" id="result" role="status" aria-live="polite"></p><button id="example">Load example</button> <button id="clear">Reset to zero</button></section>
+<section><h2>Worked example</h2><p>Two jobs finish, one inspection occurs, weighted tardiness increases by two units and 10 kB are transmitted. All other counts are zero. The cost is 0.60 + 0.30 + 0.40 = 1.30. The reward is 2 × 3.50 − 1.30 = 5.70.</p>
+<p>This example uses illustrative inputs. The calculator implements the paper’s accounting equation. Policy training, safety checks and machine dynamics are described in the article.</p></section>
+<footer>Md. Ashraful Babu, Ali AlArjani and Mohamed Lahby. <em>Future Internet</em> 18(8), 430 (2026). <a href="https://doi.org/10.3390/fi18080430">Article DOI</a> · <a href="https://api.crossref.org/works/10.3390/fi18080430/transform/application/x-bibtex">BibTeX</a> · <a href="https://github.com/ashraful388/research-publications/blob/main/mira.js">Calculator source</a></footer>
+<script src="mira.js"></script></main></body></html>
